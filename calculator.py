@@ -1,24 +1,31 @@
-import time
-print("WELCOME TO YANN CALCULATOR")
-select = int(input("select calculation [1.Plus, addiction, times. 2.times decimal]: "))
-if select == 1:
-    first_number = int(input("Input first number: "))
-    second_number = int(input("Input second number: "))
-    choose = int(input("Select type [1.Plus,2.addiction, 3,times]:"))
-    print("Loading.....")
-    time.sleep(3)
-    if choose == 1:
-        print("Results:", first_number + second_number)
-    elif choose == 2:
-        print("Results:", first_number - second_number)
-    elif choose == 3:
-        print("Results:", first_number * second_number)
-    else:
-        print("please enter the correct number!")
-        exit()
-elif select == 2:
-    first_number_decimal = float(input("Input first number:" ))
-    second_number_decimal = float(input("Input second number:"))
-    print("Loading....")
-    time.sleep(1)
-    print("Results:", first_number_decimal * second_number_decimal)
+# SIMPLE CALCULATOR
+
+# HOME PAGE
+name = input('Before we start, what is your name? : ')
+print('Welcome to Calculator V1.0.0 ' + name + '!')
+
+# PROCESSING
+number1 = input('Input first number: ')
+number1_i = int(number1)
+ask1 = input('Before we continue to second number, select the math addition. [1].Plus, [2].Negative, [3].Divided, [4].Times: ')
+if ask1 == '1':
+    print('You choose plus!')
+    number2 = input('Input the second number: ')
+    number2_i = int(number2)
+    result = number1_i + number2_i
+    print('the result is ' + str(result))
+elif ask1 == '2':
+    number2_2 = input('Input the second number: ')
+    number2_2_i = int(number2_2)
+    result2 = number1_i - number2_2_i
+    print('The result is ' + str(result2))
+elif ask1 == '3':
+    number2_2_2 = input('Input the second number: ')
+    number_2_2_2_i = int(number2_2_2)
+    result3 = number1_i / number_2_2_2_i
+    print('The result is ' + str(result3))
+elif ask1 == '4':
+    number2_2_2_2 = input('Input the second number: ')
+    number2_2_2_2_i = int(number2_2_2_2)
+    result4 = number1_i * number2_2_2_2_i
+    print('The result is ' + str(result4))
